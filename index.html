@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration & Verification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="registration-card">
+    <h2>User Details</h2>
+    <p>Please fill in your information to proceed.</p>
+    
+    <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" id="userName" placeholder="John D">
+    </div>
+
+    <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" id="userPhone" maxlength="10" placeholder="0712 345 678">
+    </div>
+
+    <div class="robot-check">
+        <label id="captchaQuestion">Prove you are human: What is 5 + 3?</label>
+        <input type="number" id="captchaInput" placeholder="Enter answer">
+    </div>
+
+    <button onclick="validateForm()">Submit Details</button>
+    <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+<python src="server.py"></python>
+</body>
+</html>
